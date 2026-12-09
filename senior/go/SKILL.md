@@ -1,6 +1,6 @@
 ---
 name: go
-description: "Go reference pack (1.22-1.26): language core, concurrency, layout and tooling, web services, data, testing, profiling, observability, security. Covers generics, slices/maps helpers, iterators and range-over-func, error wrapping and errors.Join, defer semantics; goroutines, channels, context, errgroup, worker pools, leak patterns; cmd/internal layout, modules, go.work, golangci-lint, release; net/http routing, chi/echo/gin, gRPC, graceful shutdown; database/sql, pgx, sqlc, migrations; table-driven tests, fuzzing, benchmarks, Testcontainers; pprof, trace, GOGC/GOMEMLIMIT; slog, OpenTelemetry, Prometheus, crypto, supply chain. Use when writing, reviewing, debugging, or migrating non-trivial Go services and libraries, or when current idioms, decision tables, and pitfalls are needed."
+description: "Go reference pack (1.25-1.27): language core, concurrency, layout and tooling, web services, data, testing, profiling, observability, security. Covers generics, slices/maps helpers, iterators and range-over-func, error wrapping and errors.Join, defer semantics; goroutines, channels, context, errgroup, worker pools, leak patterns; cmd/internal layout, modules, go.work, golangci-lint, release; net/http routing, chi/echo/gin, gRPC, graceful shutdown; database/sql, pgx, sqlc, migrations; table-driven tests, fuzzing, benchmarks, Testcontainers; pprof, trace, GOGC/GOMEMLIMIT; slog, OpenTelemetry, Prometheus, crypto, supply chain. Use when writing, reviewing, debugging, or migrating non-trivial Go services and libraries, or when current idioms, decision tables, and pitfalls are needed."
 license: MIT
 metadata:
   port: "skill://senior/go"
@@ -15,7 +15,7 @@ metadata:
 
 # Go
 
-Reference pack for production Go in the 1.22-1.26 window. It assumes modern modules, generics, iterators, and `log/slog`, and treats the language as a systems and backend-services tool: explicit errors, owned goroutines, bounded resources, measurable performance. The depth lives in `references/`; load only the files the task needs.
+Reference pack for production Go in the 1.25-1.27 window. It assumes modern modules, generics, iterators, and `log/slog`, and treats the language as a systems and backend-services tool: explicit errors, owned goroutines, bounded resources, measurable performance. The depth lives in `references/`; load only the files the task needs.
 
 ## Version floors
 

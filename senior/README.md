@@ -19,7 +19,7 @@
 
 <pre><code>---
 name: python
-description: "Python reference pack (3.12-3.14): language core, typing, async, web frameworks, data layer, testing, tooling, performance, security, deployment. Use when writing or reviewing non-trivial Python."
+description: "Python reference pack (3.12-3.15): language core, typing, async, web frameworks, data layer, testing, tooling, performance, security, deployment. Use when writing or reviewing non-trivial Python."
 license: MIT
 metadata:
   port: "skill://senior/python"
@@ -79,7 +79,7 @@ metadata:
 
 <ul>
   <li><strong>Exhaustive</strong> — each reference is 150-350 lines of dense content; a pack is a small book on its domain, not a cheatsheet.</li>
-  <li><strong>Current</strong> — content reflects the state of the ecosystem in 2026. State version floors (for example Python 3.12-3.14) and prefer stable APIs. Do not invent exact version numbers: use ranges and say "verify upstream" when uncertain.</li>
+  <li><strong>Current</strong> — content reflects the state of the ecosystem in 2026. State version floors (for example Python 3.12-3.15) and prefer stable APIs. Do not invent exact version numbers: use ranges and say "verify upstream" when uncertain.</li>
   <li><strong>Practical</strong> — decision tables, minimal runnable snippets, anti-patterns, checklists, migration notes for deprecated advice.</li>
   <li><strong>Indexed</strong> — <code>SKILL.md</code> is the map: triggers, core rules, and a table listing every reference with scope and "load when". The depth lives in <code>references/</code>.</li>
   <li><strong>Links</strong> — references cross-link each other with relative paths (<code>./02-async.md</code>); every link must resolve.</li>
@@ -105,6 +105,14 @@ metadata:
     <tr><td><code>performance</code></td><td>practice</td><td>senior-architecture, senior-frontend, senior-backend, senior-python, orchestrator</td><td>stable</td></tr>
     <tr><td><code>python</code></td><td>language</td><td>senior-python, senior-data-ml, orchestrator</td><td>stable</td></tr>
     <tr><td><code>rust</code></td><td>language</td><td>senior-rust, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>rust-async-web</code></td><td>language</td><td>rust-async-web-developer, senior-rust, senior-backend, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>rust-cli-tui</code></td><td>language</td><td>rust-cli-tui-developer, senior-rust, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>rust-crypto</code></td><td>language</td><td>rust-crypto-engineer, senior-rust, senior-appsec, senior-pentest, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>rust-data</code></td><td>language</td><td>rust-data-engineer, senior-rust, senior-data-ml, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>rust-embedded</code></td><td>language</td><td>rust-embassy-developer, senior-rust, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>rust-observability</code></td><td>language</td><td>rust-observability-engineer, senior-rust, senior-devops, senior-cloud-native, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>rust-parallelism</code></td><td>language</td><td>rust-parallelism-engineer, senior-rust, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>rust-system-info</code></td><td>language</td><td>rust-sinf-specialist, senior-rust, orchestrator</td><td>stable</td></tr>
     <tr><td><code>secure-coding</code></td><td>practice</td><td>senior-appsec, senior-pentest, all coding agents, orchestrator</td><td>stable</td></tr>
     <tr><td><code>security</code></td><td>practice</td><td>senior-appsec, senior-pentest, senior-cloud-native, orchestrator</td><td>stable</td></tr>
     <tr><td><code>systems</code></td><td>platform</td><td>senior-systems, orchestrator</td><td>stable</td></tr>

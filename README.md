@@ -8,7 +8,7 @@ Knowledge layer for [OpenCode](https://opencode.ai) and [Claude Code](https://do
 |---|---|---|---|
 | `web-fullstack/` | Full-stack web project skills by archetype: `portfolio/xscriptor`, `devtools/devx`, `platform/samurai`, `design/xglassmorphism` | 4 | Loaded on demand by the native `skill` tool |
 | `content/` | Content systems: `linkedin` (post copies, hashtags, cadence, image generator) | 1 | Loaded on demand by the native `skill` tool |
-| `senior/` | Exhaustive per-domain reference packs (language, platform, practice) | 18 | Loaded on demand by agents or the orchestrator; optional via a stable port |
+| `senior/` | Exhaustive per-domain reference packs (language, platform, practice) | 26 | Loaded on demand by agents or the orchestrator; optional via a stable port |
 
 ```
 skills/
@@ -20,7 +20,7 @@ skills/
   content/
     linkedin/                SKILL.md + README.md + references/ + scripts/
   senior/
-    <pack>/                  SKILL.md + references/   (18 packs)
+    <pack>/                  SKILL.md + references/   (26 packs)
     README.md                contract, port spec, registry
 ```
 
