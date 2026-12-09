@@ -113,6 +113,7 @@ metadata:
     <tr><td><code>rust-embedded</code></td><td>language</td><td>rust-embassy-developer, senior-rust, orchestrator</td><td>stable</td></tr>
     <tr><td><code>rust-observability</code></td><td>language</td><td>rust-observability-engineer, senior-rust, senior-devops, senior-cloud-native, orchestrator</td><td>stable</td></tr>
     <tr><td><code>rust-parallelism</code></td><td>language</td><td>rust-parallelism-engineer, senior-rust, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>rust-refactoring</code></td><td>practice</td><td>rust-refactor-architecture, rust-refactor-scalability, rust-refactor-multiplatform, rust-refactor-tls, rust-refactor-api, rust-refactor-migration, rust-refactor-verification, senior-rust, orchestrator</td><td>stable</td></tr>
     <tr><td><code>rust-system-info</code></td><td>language</td><td>rust-sinf-specialist, senior-rust, orchestrator</td><td>stable</td></tr>
     <tr><td><code>secure-coding</code></td><td>practice</td><td>senior-appsec, senior-pentest, all coding agents, orchestrator</td><td>stable</td></tr>
     <tr><td><code>security</code></td><td>practice</td><td>senior-appsec, senior-pentest, senior-cloud-native, orchestrator</td><td>stable</td></tr>
