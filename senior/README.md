@@ -99,6 +99,7 @@ metadata:
     <tr><td><code>deployment</code></td><td>practice</td><td>senior-devops, senior-cloud-native, senior-node-backend, orchestrator</td><td>stable</td></tr>
     <tr><td><code>go</code></td><td>language</td><td>senior-go, orchestrator</td><td>stable</td></tr>
     <tr><td><code>java-kotlin</code></td><td>language</td><td>senior-jvm, orchestrator</td><td>stable</td></tr>
+    <tr><td><code>linux-rust-kernel</code></td><td>platform</td><td>senior-systems, senior-rust, orchestrator</td><td>stable</td></tr>
     <tr><td><code>mobile</code></td><td>platform</td><td>senior-mobile, orchestrator</td><td>stable</td></tr>
     <tr><td><code>monorepo</code></td><td>practice</td><td>senior-architecture, senior-devops, senior-frontend-ts, senior-node-backend, orchestrator</td><td>stable</td></tr>
     <tr><td><code>observability</code></td><td>practice</td><td>senior-devops, senior-cloud-native, senior-systems, orchestrator</td><td>stable</td></tr>
