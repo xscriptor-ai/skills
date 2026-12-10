@@ -7,7 +7,7 @@ Knowledge layer for [OpenCode](https://opencode.ai) and [Claude Code](https://do
 | Directory | Contents | Items | How it is consumed |
 |---|---|---|---|
 | `web-fullstack/` | Full-stack web project skills by archetype: `portfolio/xscriptor`, `devtools/devx`, `platform/samurai`, `design/xglassmorphism` | 4 | Loaded on demand by the native `skill` tool |
-| `content/` | Content systems: `linkedin` (post copies, hashtags, cadence, image generator) | 1 | Loaded on demand by the native `skill` tool |
+| `content/` | Content systems: `linkedin` (post copies, hashtags, cadence, image generator) plus the writing suite (`writing-craft`, `scientific-writing`, `technical-writing`, `literary-writing`) | 5 | Loaded on demand by the native `skill` tool |
 | `senior/` | Exhaustive per-domain reference packs (language, platform, practice) | 28 | Loaded on demand by agents or the orchestrator; optional via a stable port |
 
 ```
@@ -19,10 +19,27 @@ skills/
     design/xglassmorphism/   SKILL.md + README.md + references/
   content/
     linkedin/                SKILL.md + README.md + references/ + scripts/
+    writing-craft/           SKILL.md + references/   (shared prose craft)
+    scientific-writing/      SKILL.md + references/   (papers and peer review)
+    technical-writing/       SKILL.md + references/   (product and developer docs)
+    literary-writing/        SKILL.md + references/   (fiction and creative nonfiction)
   senior/
     <pack>/                  SKILL.md + references/   (28 packs)
     README.md                contract, port spec, registry
 ```
+
+## Content Writing Suite
+
+Four skills share one contract for document work:
+
+| Skill | Scope | Typical consumers |
+|---|---|---|
+| `writing-craft` | Synthesis ladder, voice and rhythm, anti-generic prose, revision, evidence and language ethics | All writing agents |
+| `scientific-writing` | IMRaD and variants, abstracts, statistics reporting, citations and venues, peer review and revision | `scientific-writer`, `scientific-reviewer`, `scientific-researcher` |
+| `technical-writing` | Diataxis, READMEs, procedures, reference, style, runbooks, docs-as-code, maintenance | `technical-writer`, `technical-docs-reviewer`, `docs-writer`, `markdown-architect` |
+| `literary-writing` | Voice and POV, scene and structure, dialogue and subtext, prose rhythm, revision and line editing | `literary-writer`, `literary-editor`, `content-editor` |
+
+The suite defaults to a compact, plain-language answer, expands to full depth when the task or the user asks for it, writes in the user's language, and forbids emojis and generic model prose. Every skill is optional: agents degrade gracefully and state the degraded mode when a pack is not installed.
 
 ## Senior Reference Packs
 
