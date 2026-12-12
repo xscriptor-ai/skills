@@ -7,7 +7,7 @@ Knowledge layer for [OpenCode](https://opencode.ai) and [Claude Code](https://do
 | Directory | Contents | Items | How it is consumed |
 |---|---|---|---|
 | `web-fullstack/` | Full-stack web project skills by archetype: `portfolio/xscriptor`, `devtools/devx`, `platform/samurai`, `design/xglassmorphism` | 4 | Loaded on demand by the native `skill` tool |
-| `content/` | Content systems: `linkedin` (post copies, hashtags, cadence, image generator) plus the writing suite (`writing-craft`, `scientific-writing`, `technical-writing`, `literary-writing`) | 5 | Loaded on demand by the native `skill` tool |
+| `content/` | Content systems: `linkedin` (post copies, hashtags, cadence, image generator) plus the writing suite (`writing-craft`, `scientific-writing`, `technical-writing`, `literary-writing`) and the documentation suite (`documentation-levels`, `code-to-docs`, `plain-prose`) | 8 | Loaded on demand by the native `skill` tool |
 | `senior/` | Exhaustive per-domain reference packs (language, platform, practice) | 28 | Loaded on demand by agents or the orchestrator; optional via a stable port |
 
 ```
@@ -23,14 +23,17 @@ skills/
     scientific-writing/      SKILL.md + references/   (papers and peer review)
     technical-writing/       SKILL.md + references/   (product and developer docs)
     literary-writing/        SKILL.md + references/   (fiction and creative nonfiction)
+    documentation-levels/    SKILL.md + references/   (L0-L4 levels, coverage, governance)
+    code-to-docs/            SKILL.md + references/   (extraction, evidence, drift control)
+    plain-prose/             SKILL.md + references/   (prosaic register, anti-poetic, anti-normalized)
   senior/
     <pack>/                  SKILL.md + references/   (28 packs)
     README.md                contract, port spec, registry
 ```
 
-## Content Writing Suite
+## Content Writing and Documentation Suite
 
-Four skills share one contract for document work:
+Seven skills share one contract for document work:
 
 | Skill | Scope | Typical consumers |
 |---|---|---|
@@ -38,6 +41,9 @@ Four skills share one contract for document work:
 | `scientific-writing` | IMRaD and variants, abstracts, statistics reporting, citations and venues, peer review and revision | `scientific-writer`, `scientific-reviewer`, `scientific-researcher` |
 | `technical-writing` | Diataxis, READMEs, procedures, reference, style, runbooks, docs-as-code, maintenance | `technical-writer`, `technical-docs-reviewer`, `docs-writer`, `markdown-architect` |
 | `literary-writing` | Voice and POV, scene and structure, dialogue and subtext, prose rhythm, revision and line editing | `literary-writer`, `literary-editor`, `content-editor` |
+| `documentation-levels` | L0-L4 ladder, coverage matrices, authoring per level, promotion and demotion, ownership and freshness | `documentation-architect`, `code-docs-extractor`, `technical-writer` |
+| `code-to-docs` | Code reading strategy, evidence grades and anchors, contract extraction, architecture and rationale, docs-as-code drift checks | `code-docs-extractor`, `documentation-architect`, `technical-writer` |
+| `plain-prose` | Prosaic register, anti-poetic rules, anti-normalized patterns, rhythm and precision, rewriting protocol | `plain-prose-writer`, all writing agents |
 
 The suite defaults to a compact, plain-language answer, expands to full depth when the task or the user asks for it, writes in the user's language, and forbids emojis and generic model prose. Every skill is optional: agents degrade gracefully and state the degraded mode when a pack is not installed.
 
